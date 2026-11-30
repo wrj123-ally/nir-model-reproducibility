@@ -1,0 +1,4 @@
+excluded_id,retained_id,class,reason,matched_ids
+GR-row67,,1,conflicting_class,GR-row67|CV-row24|CV-row47
+CV-row24,,0,conflicting_class,GR-row67|CV-row24|CV-row47
+CV-row47,,0,conflicting_class,GR-row67|CV-row24|CV-row47

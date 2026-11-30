@@ -1,0 +1,28 @@
+{
+  "lv": 2,
+  "input_rows": 151,
+  "exact_duplicate_rows_excluded": 3,
+  "conflicting_rows_excluded": 3,
+  "unique_by_class_0_then_1": [
+    58,
+    90
+  ],
+  "development_count": 104,
+  "holdout_count": 44,
+  "matrix_adulterant_then_glehniae": [
+    [
+      17,
+      0
+    ],
+    [
+      0,
+      27
+    ]
+  ],
+  "accuracy": 1.0,
+  "balanced_accuracy": 1.0,
+  "data_sha256": {
+    "corn-eigenvector.zip": "8a2d1a03648b6ad334caaafa5d8377bf945ba1477a5082c4963d705d07cca795",
+    "glehniae.xlsx": "b23288689381c5138122b98144757283194a75f98b9592e6688280c329cdb549"
+  }
+}
